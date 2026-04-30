@@ -1,0 +1,82 @@
+christopher.notley@OXJXNDQJ7243 jde-analysis % bash ./run.sh \
+  --dir sample-jde \
+  --graph sample-jde/B5521107.txt \
+  --function CAMSPriceEngineServer
+▶ image jde-pgvector already present (use --rebuild to force)
+▶ container jde-pg already running
+▶ waiting for postgres to be ready ready
+▶ using macOS Keychain certificates for Python HTTPS
+▶ installing Python dependencies into venv (one-time, may take a few minutes)
+▶ pre-fetching BAAI/bge-small-en-v1.5 via curl into /Users/christopher.notley/jde-analysis/.venv/models/BAAI__bge-small-en-v1.5
+▶   ↓ config.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   248  100   248    0     0   1337      0 --:--:-- --:--:-- --:--:--  1333
+100   743  100   743    0     0   3581      0 --:--:-- --:--:-- --:--:--  3581
+▶   ↓ tokenizer.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   254  100   254    0     0   1804      0 --:--:-- --:--:-- --:--:--  1814
+100  694k  100  694k    0     0  2693k      0 --:--:-- --:--:-- --:--:-- 2693k
+▶   ↓ tokenizer_config.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   268  100   268    0     0   1887      0 --:--:-- --:--:-- --:--:--  1900
+100   366  100   366    0     0   2211      0 --:--:-- --:--:-- --:--:--  2211
+▶   ↓ vocab.txt
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   244  100   244    0     0   1694      0 --:--:-- --:--:-- --:--:--  1706
+100  226k  100  226k    0     0   923k      0 --:--:-- --:--:-- --:--:--  923k
+▶   ↓ special_tokens_map.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   272  100   272    0     0   1807      0 --:--:-- --:--:-- --:--:--  1801
+100   125  100   125    0     0    601      0 --:--:-- --:--:-- --:--:--   601
+▶   ↓ model.safetensors
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100  1357  100  1357    0     0   9049      0 --:--:-- --:--:-- --:--:--  9107
+100  127M  100  127M    0     0  41.1M      0  0:00:03  0:00:03 --:--:-- 47.8M
+▶   ↓ sentence_bert_config.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   276  100   276    0     0   1775      0 --:--:-- --:--:-- --:--:--  1780
+100    52  100    52    0     0    289      0 --:--:-- --:--:-- --:--:--   289
+▶   ↓ config_sentence_transformers.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   292  100   292    0     0   1892      0 --:--:-- --:--:-- --:--:--  1896
+100   124  100   124    0     0    692      0 --:--:-- --:--:-- --:--:--   692
+▶   ↓ modules.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   250  100   250    0     0   1651      0 --:--:-- --:--:-- --:--:--  1655
+100   349  100   349    0     0   1745      0 --:--:-- --:--:-- --:--:--  1745
+▶   ↓ 1_Pooling/config.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   272  100   272    0     0   1816      0 --:--:-- --:--:-- --:--:--  1825
+100   190  100   190    0     0   1090      0 --:--:-- --:--:-- --:--:--  1090
+▶ model cached locally; will load offline
+▶ ingesting B5521107.txt → CAMSPriceEngineServer (embedder=sentence-transformers)
+2026-04-30 11:26:15,707 INFO ingest: indexing /Users/christopher.notley/jde-analysis/sample-jde
+2026-04-30 11:26:15,938 INFO ingest: walking from 1 root(s) in B5521107.txt
+2026-04-30 11:26:15,940 INFO ingest: reachable functions: 189, edges: 742
+/Users/christopher.notley/jde-analysis/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+2026-04-30 11:26:18,417 INFO ingest: loading sentence-transformers model /Users/christopher.notley/jde-analysis/.venv/models/BAAI__bge-small-en-v1.5
+2026-04-30 11:26:18,434 INFO sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-04-30 11:26:18,434 INFO sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: /Users/christopher.notley/jde-analysis/.venv/models/BAAI__bge-small-en-v1.5
+2026-04-30 11:26:18,708 INFO ingest: embedder=sentence-transformers:/Users/christopher.notley/jde-analysis/.venv/models/BAAI__bge-small-en-v1.5 dim=384 chunk_chars=1800 overlap=200
+2026-04-30 11:26:18,981 INFO ingest: embedding 592 chunk(s) across 189 function(s)
+2026-04-30 11:26:22,347 INFO ingest: embedded in 3.4s (175.8 chunks/s)
+2026-04-30 11:26:22,724 INFO ingest: building/refreshing HNSW index
+done. run_id=3  functions=189  edges=742  embedder=sentence-transformers:/Users/christopher.notley/jde-analysis/.venv/models/BAAI__bge-small-en-v1.5
+▶ skipping spec generation: no API access configured.
+  Either:
+    (a) export ANTHROPIC_API_KEY=sk-ant-... and rerun, or
+    (b) drop a proxy_config.py file (provided by the proxy operator) into
+        /Users/christopher.notley/jde-analysis/ and rerun. With proxy_config.py present, no env var
+        is needed on this machine.
+christopher.notley@OXJXNDQJ7243 jde-analysis % 
